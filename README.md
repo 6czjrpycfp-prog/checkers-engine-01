@@ -16,6 +16,17 @@ captures, a transposition table, and an evaluation of material (man 100,
 king 300), advancement, back-rank guard, mobility and a trade bonus.
 It talks to the env at `MAKEFUN_ENV_URL` and plays the house ladder.
 
+## Local grading
+
+Graded with the kit's `grade-local` (process driver, 2 practice trials,
+then a third trial in a baseline run): Elo 1046, 1009 and 1094
+(mean about 1050), no game lost on time — the engine's thinking totalled
+249–307 s of the 360 s trial clock, with no single move over 0.5 s.
+Node budgets by pieces on the board: 15,000 / 20,000 / 30,000.
+Move generation was checked against an independent 32-square reference
+generator (745/745 positions, including multi-jumps, crowning-ends-move
+and king moves).
+
 ## License
 
 MIT — see LICENSE.
